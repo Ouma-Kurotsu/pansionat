@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 40px; }
+form { max-width: 320px; display: flex; flex-direction: column; gap: 10px; }
+input, select, button { padding: 8px; }
+table { border-collapse: collapse; margin: 20px 0; }
+td, th { border: 1px solid #ccc; padding: 6px 12px; }
